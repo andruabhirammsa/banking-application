@@ -1,0 +1,505 @@
+﻿
+C:\Users\HP\Downloads\Banking\server-java>set ERROR_CODE=0 
+
+C:\Users\HP\Downloads\Banking\server-java>"java.exe"  -classpath "C:\Users\HP\Downloads\Banking\server-java\.mvn\wrapper\maven-wrapper.jar" org.apache.maven.wrapper.MavenWrapperMain "-Dmaven.multiModuleProjectDirectory=C:\Users\HP\Downloads\Banking\server-java\."  clean compile -DskipTests 
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.kisanbank:banking >------------------------
+[INFO] Building banking 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ banking ---
+[INFO] Deleting C:\Users\HP\Downloads\Banking\server-java\target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ banking ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ banking ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 28 source files with javac [forked debug parameters release 17] to target\classes
+[WARNING] Unable to autodetect 'javac' path, using 'javac' from the environment.
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\AuthController.java:[67,31] error: cannot find symbol
+  symbol:   method getId()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\AuthController.java:[68,34] error: cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\AuthController.java:[69,33] error: cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\AuthController.java:[70,37] error: cannot find symbol
+  symbol:   method getFullName()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\AuthService.java:[35,24] error: cannot find symbol
+  symbol:   method builder()
+  location: class User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\AuthService.java:[48,33] error: cannot find symbol
+  symbol:   method builder()
+  location: class Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\AuthService.java:[64,36] error: cannot find symbol
+  symbol:   method builder()
+  location: class Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\AuthService.java:[76,38] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[42,42] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[45,53] error: cannot find symbol
+  symbol:   method builder()
+  location: class Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[47,50] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[58,65] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[60,57] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[62,68] error: cannot find symbol
+  symbol:   method builder()
+  location: class TransactionResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[64,48] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[65,58] error: cannot find symbol
+  symbol:   method getTransactionId()
+  location: variable transaction of type Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[73,27] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[77,42] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[80,53] error: cannot find symbol
+  symbol:   method builder()
+  location: class Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[81,52] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[93,68] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[95,57] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[97,68] error: cannot find symbol
+  symbol:   method builder()
+  location: class TransactionResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[99,48] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[100,58] error: cannot find symbol
+  symbol:   method getTransactionId()
+  location: variable transaction of type Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[111,31] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[115,50] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[116,46] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable toAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[121,53] error: cannot find symbol
+  symbol:   method builder()
+  location: class Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[122,56] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[134,70] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[136,103] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[139,66] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable toAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[141,61] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[142,59] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable toAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[144,68] error: cannot find symbol
+  symbol:   method builder()
+  location: class TransactionResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[146,52] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[147,58] error: cannot find symbol
+  symbol:   method getTransactionId()
+  location: variable transaction of type Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[154,39] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[154,67] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[162,60] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[165,64] error: cannot find symbol
+  symbol:   method builder()
+  location: class ProfileResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[166,99] error: cannot find symbol
+  symbol:   method builder()
+  location: class CustomerDetails
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[167,62] error: cannot find symbol
+  symbol:   method getName()
+  location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[168,61] error: cannot find symbol
+  symbol:   method getAge()
+  location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[169,61] error: cannot find symbol
+  symbol:   method getDob()
+  location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[170,68] error: cannot find symbol
+  symbol:   method getFatherName()
+  location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[171,68] error: cannot find symbol
+  symbol:   method getMotherName()
+  location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[172,68] error: cannot find symbol
+  symbol:   method getOccupation()
+  location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[174,91] error: cannot find symbol
+  symbol:   method builder()
+  location: class UserDetails
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[175,59] error: cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[176,59] error: cannot find symbol
+  symbol:   method getPhone()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[177,61] error: cannot find symbol
+  symbol:   method getAddress()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[178,61] error: cannot find symbol
+  symbol:   method getAadhaar()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[179,57] error: cannot find symbol
+  symbol:   method getPan()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[181,97] error: cannot find symbol
+  symbol:   method builder()
+  location: class AccountDetails
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[182,70] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[183,61] error: cannot find symbol
+  symbol:   method getIfsc()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[184,68] error: cannot find symbol
+  symbol:   method getAccountType()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[185,64] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[186,63] error: cannot find symbol
+  symbol:   method getStatus()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[199,45] error: cannot find symbol
+  symbol:   method getName()
+  location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[207,27] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[211,42] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[214,53] error: cannot find symbol
+  symbol:   method builder()
+  location: class Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[215,52] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[227,88] error: cannot find symbol
+  symbol:   method getAccountNumber()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[230,99] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[232,68] error: cannot find symbol
+  symbol:   method builder()
+  location: class TransactionResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[234,48] error: cannot find symbol
+  symbol:   method getBalance()
+  location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[235,58] error: cannot find symbol
+  symbol:   method getTransactionId()
+  location: variable transaction of type Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\SupportController.java:[32,37] error: constructor TransactionResponse in class TransactionResponse cannot be applied to given types;
+  required: no arguments
+  found:    String,BigDecimal,<null>
+  reason: actual and formal argument lists differ in length
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\SupportController.java:[38,61] error: constructor TransactionResponse in class TransactionResponse cannot be applied to given types;
+  required: no arguments
+  found:    String,BigDecimal,<null>
+  reason: actual and formal argument lists differ in length
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\security\UserDetailsServiceImpl.java:[27,20] error: cannot find symbol
+  symbol:   method getEmail()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\security\UserDetailsServiceImpl.java:[28,20] error: cannot find symbol
+  symbol:   method getPassword()
+  location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\security\UserDetailsServiceImpl.java:[29,83] error: cannot find symbol
+  symbol:   method getRole()
+  location: variable user of type User
+[INFO] 76 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  10.155 s
+[INFO] Finished at: 2026-03-12T10:43:06+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project banking: Compilation failure: Compilation failure: 
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\AuthController.java:[67,31] error: cannot find symbol
+[ERROR]   symbol:   method getId()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\AuthController.java:[68,34] error: cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\AuthController.java:[69,33] error: cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\AuthController.java:[70,37] error: cannot find symbol
+[ERROR]   symbol:   method getFullName()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\AuthService.java:[35,24] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\AuthService.java:[48,33] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\AuthService.java:[64,36] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\AuthService.java:[76,38] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[42,42] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[45,53] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[47,50] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[58,65] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[60,57] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[62,68] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class TransactionResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[64,48] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[65,58] error: cannot find symbol
+[ERROR]   symbol:   method getTransactionId()
+[ERROR]   location: variable transaction of type Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[73,27] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[77,42] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[80,53] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[81,52] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[93,68] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[95,57] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[97,68] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class TransactionResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[99,48] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[100,58] error: cannot find symbol
+[ERROR]   symbol:   method getTransactionId()
+[ERROR]   location: variable transaction of type Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[111,31] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[115,50] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[116,46] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable toAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[121,53] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[122,56] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[134,70] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[136,103] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[139,66] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable toAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[141,61] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[142,59] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable toAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[144,68] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class TransactionResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[146,52] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable fromAccount of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[147,58] error: cannot find symbol
+[ERROR]   symbol:   method getTransactionId()
+[ERROR]   location: variable transaction of type Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[154,39] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[154,67] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[162,60] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[165,64] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class ProfileResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[166,99] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class CustomerDetails
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[167,62] error: cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[168,61] error: cannot find symbol
+[ERROR]   symbol:   method getAge()
+[ERROR]   location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[169,61] error: cannot find symbol
+[ERROR]   symbol:   method getDob()
+[ERROR]   location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[170,68] error: cannot find symbol
+[ERROR]   symbol:   method getFatherName()
+[ERROR]   location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[171,68] error: cannot find symbol
+[ERROR]   symbol:   method getMotherName()
+[ERROR]   location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[172,68] error: cannot find symbol
+[ERROR]   symbol:   method getOccupation()
+[ERROR]   location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[174,91] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class UserDetails
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[175,59] error: cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[176,59] error: cannot find symbol
+[ERROR]   symbol:   method getPhone()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[177,61] error: cannot find symbol
+[ERROR]   symbol:   method getAddress()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[178,61] error: cannot find symbol
+[ERROR]   symbol:   method getAadhaar()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[179,57] error: cannot find symbol
+[ERROR]   symbol:   method getPan()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[181,97] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class AccountDetails
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[182,70] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[183,61] error: cannot find symbol
+[ERROR]   symbol:   method getIfsc()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[184,68] error: cannot find symbol
+[ERROR]   symbol:   method getAccountType()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[185,64] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[186,63] error: cannot find symbol
+[ERROR]   symbol:   method getStatus()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[199,45] error: cannot find symbol
+[ERROR]   symbol:   method getName()
+[ERROR]   location: variable customer of type Customer
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[207,27] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[211,42] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[214,53] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[215,52] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[227,88] error: cannot find symbol
+[ERROR]   symbol:   method getAccountNumber()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[230,99] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[232,68] error: cannot find symbol
+[ERROR]   symbol:   method builder()
+[ERROR]   location: class TransactionResponse
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[234,48] error: cannot find symbol
+[ERROR]   symbol:   method getBalance()
+[ERROR]   location: variable account of type Account
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\service\BankService.java:[235,58] error: cannot find symbol
+[ERROR]   symbol:   method getTransactionId()
+[ERROR]   location: variable transaction of type Transaction
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\SupportController.java:[32,37] error: constructor TransactionResponse in class TransactionResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    String,BigDecimal,<null>
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\controller\SupportController.java:[38,61] error: constructor TransactionResponse in class TransactionResponse cannot be applied to given types;
+[ERROR]   required: no arguments
+[ERROR]   found:    String,BigDecimal,<null>
+[ERROR]   reason: actual and formal argument lists differ in length
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\security\UserDetailsServiceImpl.java:[27,20] error: cannot find symbol
+[ERROR]   symbol:   method getEmail()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\security\UserDetailsServiceImpl.java:[28,20] error: cannot find symbol
+[ERROR]   symbol:   method getPassword()
+[ERROR]   location: variable user of type User
+[ERROR] C:\Users\HP\Downloads\Banking\server-java\src\main\java\com\kisanbank\banking\security\UserDetailsServiceImpl.java:[29,83] error: cannot find symbol
+[ERROR]   symbol:   method getRole()
+[ERROR]   location: variable user of type User
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+C:\Users\HP\Downloads\Banking\server-java>if not "" == "on" goto end 
+
+C:\Users\HP\Downloads\Banking\server-java>exit /B 1 

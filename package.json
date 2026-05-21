@@ -1,0 +1,11 @@
+{
+    "name": "kisan-bank-monorepo",
+    "version": "1.0.0",
+    "scripts": {
+        "dev-server": "cd server-java && .\\mvnw.cmd spring-boot:run",
+        "dev-client": "cd client && npm run dev"
+    },
+    "dependencies": {
+        "nodemon": "^3.1.14"
+    }
+}
